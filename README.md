@@ -32,7 +32,7 @@ LangChain
 ### Vector Search
 - Chroma
 ### Utilities
-- KaggleHub – dataset download
+- KaggleHub – dataset download (https://www.kaggle.com/datasets/dylanjcastillo/7k-books-with-metadata)
 - tqdm – progress tracking
 - python-dotenv – environment variable management
 ### Interface
